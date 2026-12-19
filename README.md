@@ -2,7 +2,7 @@
 
 **Senior Full-Stack Engineer · Platform & Architecture** — Belgrade, Serbia
 
-13+ years building and modernising production systems, 8+ of them in lead and architecture roles. Currently the sole senior engineer rebuilding a UK commodity-trading platform: 13 NestJS/Fastify microservices across 9 DDD bounded contexts on Kubernetes — GitOps, canary releases, SLO-gated automatic rollback — ~250k lines of TypeScript from empty repo to live multi-tenant environment, delivered largely through an AI-assisted loop I designed (~780 merged PRs in 7 months).
+13+ years building and modernising production systems, 8+ of them in lead and architecture roles. Now working independently as a freelance engineer. Most recently the sole senior engineer rebuilding a UK commodity-trading platform: 13 NestJS/Fastify microservices across 9 DDD bounded contexts on Kubernetes — GitOps, canary releases, SLO-gated automatic rollback — ~250k lines of TypeScript from empty repo to live multi-tenant environment, delivered largely through an AI-assisted loop I designed (~780 merged PRs in 7 months).
 
 ## What I work with
 
@@ -25,6 +25,10 @@
   - [How this is built](https://github.com/milosCvetkovicDev/football-trackers#how-this-is-built) — 25 cross-referenced ADRs; 32-suite server gate behind a runner that cannot silently shrink; Playwright e2e across five self-contained stacks driven by a simulated device fleet (no hardware, no mocks); static posture guards that fail CI if a deploy stack drifts.
   - [Decision records](https://miloscvetkovicdev.github.io/football-trackers/docs/decisions/) — from transport choice and MQTT security to location-data retention and right-to-erasure.
 
+- [omarchy-motri](https://github.com/milosCvetkovicDev/omarchy-motri) — Motri, an Omarchy shell plugin that watches local llama.cpp servers from the bar: the loaded model and live tokens per second in the bar, and a panel to load, unload, start, stop and restart `llama-server`, read its logs and see the first NVIDIA GPU. It asks loopback ports only, sends no API key and needs no root.
+  - [Swap guard](https://github.com/milosCvetkovicDev/omarchy-motri#swap-guard) — for a GPU that holds one model at a time, loading a second model becomes an explicit switch.
+  - [Router mode](https://github.com/milosCvetkovicDev/omarchy-motri#router-mode) — a `llama-server` started without a model lists the models it can load; the panel has `load` and `unload` for each.
+
 ## Elsewhere
 
-[LinkedIn](https://linkedin.com/in/milos-cvetkovic-dev) · cvetkovicmilos@gmail.com
+[miloscvetkovic.dev](https://miloscvetkovic.dev) · [LinkedIn](https://linkedin.com/in/milos-cvetkovic-dev) · cvetkovicmilos@gmail.com
