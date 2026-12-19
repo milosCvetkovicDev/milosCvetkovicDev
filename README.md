@@ -27,7 +27,7 @@
 
 - [omarchy-motri](https://github.com/milosCvetkovicDev/omarchy-motri) — Motri, an Omarchy shell plugin that watches local llama.cpp servers from the bar: the loaded model and live tokens per second in the bar, and a panel to load, unload, start, stop and restart `llama-server`, read its logs and see the first NVIDIA GPU. It asks loopback ports only, sends no API key and needs no root.
   - [Swap guard](https://github.com/milosCvetkovicDev/omarchy-motri#swap-guard) — for a GPU that holds one model at a time, loading a second model becomes an explicit switch.
-  - [Router mode](https://github.com/milosCvetkovicDev/omarchy-motri#router-mode) — a `llama-server` started without a model lists the models it can load; the panel has `load` and `unload` for each.
+  - [Router mode](https://github.com/milosCvetkovicDev/omarchy-motri#router-mode) — a `llama-server` started without a model lists the models it can load; the panel shows up to 16 of them with `load` and `unload`.
 
 ## Elsewhere
 
